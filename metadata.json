@@ -1,0 +1,5 @@
+{
+  "name": "IdeaForge: The AI Game Concept Engine",
+  "description": "A web application to help game developers rapidly generate, refine, document, and visualize novel game concepts, including their main and sub-characters, using generative AI.",
+  "requestFramePermissions": []
+}
